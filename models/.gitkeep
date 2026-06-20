@@ -1,0 +1,3 @@
+# Models directory
+# Custom model weights can be placed here.
+# The default yolov8n.pt is auto-downloaded by Ultralytics on first run.
